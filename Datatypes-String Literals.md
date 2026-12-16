@@ -13,6 +13,9 @@ men_stepped_on_the_moon = input()
 print(men_stepped_on_the_moon)
 
 ## Output
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/0f202682-0881-4b63-88a6-9190cad12d69" />
+
 
 
 ## Result
+Thus, the Python program to read a string from the user and print it was executed successfully.
